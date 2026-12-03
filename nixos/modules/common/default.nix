@@ -60,6 +60,7 @@
       age
       sops
       ssh-copy-id
+      openssl
     ];
   };
 
