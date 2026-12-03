@@ -56,6 +56,9 @@
       gcc
       gnumake
       kubectl
+      awscli2
+      age
+      sops
     ];
   };
 
