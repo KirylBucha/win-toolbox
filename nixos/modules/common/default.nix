@@ -59,6 +59,7 @@
       awscli2
       age
       sops
+      ssh-copy-id
     ];
   };
 
