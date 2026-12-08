@@ -26,6 +26,7 @@
 
           # Auto-attach to a default tmux session when starting an interactive shell
           # Darwin/macOS: do NOT auto-attach by default; only auto-attach when launched from Alacritty.
+          # WSL2: temporarily disabled (use plain zsh).
           # Other OS: auto-attach as before.
           if command -v tmux >/dev/null 2>&1; then
             case $- in
@@ -40,6 +41,9 @@
                         # Do nothing for Apple Terminal
                       ;;
                     esac
+                  elif [[ -n "''${WSL_DISTRO_NAME:-}" || -n "''${WSL_INTEROP:-}" ]] || grep -qiE 'microsoft|wsl' /proc/version 2>/dev/null; then
+                    # Temporarily disabled on WSL2; stay in plain zsh
+                    :
                   else
                     tmux attach -t default 2>/dev/null || tmux new -s default
                   fi
