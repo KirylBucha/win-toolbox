@@ -25,6 +25,14 @@ home-manager = {
 };
 ```
 
+### Create symlink to local keys
+
+Create directory and symlink to local keys in OneDrive:
+```Bash
+sudo mkdir -p /Users/kirylbucha/Library/CloudStorage/OneDrive-DataMolaLLC/
+sudo ln -sf "$HOME/Library/CloudStorage/OneDrive-DataMolaLLC/Desktop_v0904" /Users/kirylbucha/Library/CloudStorage/OneDrive-DataMolaLLC
+```
+
 ### Clone Toolbox repository
 
 Install temporary tools:

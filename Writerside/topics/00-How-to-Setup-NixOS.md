@@ -67,6 +67,14 @@ rm $HOME/.ssh -rf
 rm $HOME/.kube -rf
 ```
 
+### Create symlink to local keys
+
+Create directory and symlink to local keys in OneDrive:
+```Bash
+sudo mkdir -p /Users/kirylbucha/Library/CloudStorage/OneDrive-DataMolaLLC/
+sudo ln -sf "/mnt/c/Users/%default-user%/OneDrive - DataMola LLC/Desktop_v0904" /Users/kirylbucha/Library/CloudStorage/OneDrive-DataMolaLLC
+```
+
 ### Clone Toolbox repository
 
 Install temporary tools:
